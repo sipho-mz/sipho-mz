@@ -15,8 +15,8 @@
 
 Name: Siphoesihle Zwane
 
-Bio: Early-career data professional in Johannesburg, South Africa. 12-month Learning
-     Technology internship at Prosus (2025–2026). Building data pipeline and AI workflows.
+Bio: Early-career professional in Johannesburg, South Africa. 12-month internship
+     at Prosus/Naspers (2025–2026). Building data pipeline and AI workflows.
 
 Interests:
   [
