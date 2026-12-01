@@ -16,12 +16,12 @@
 Name: Siphoesihle Zwane
 
 Bio: Early-career data professional in Johannesburg, South Africa. 12-month Learning
-     Technology internship at Prosus (2025–2026). Building Python and SQL data pipeline projects.
+     Technology internship at Prosus (2025–2026). Building data pipeline and AI workflows.
 
 Interests:
   [
+    "AI & Data",
     "Formal Methods",
-    "AI",
   ]
 ```
 
