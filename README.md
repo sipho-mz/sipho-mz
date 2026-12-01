@@ -20,8 +20,8 @@ Bio: Early-career data professional in Johannesburg, South Africa. 12-month Lear
 
 Interests:
   [
-    "AI & Data",
-    "Formal Methods",
+    "AI & Data Engineering",
+    "Formal Methods and Verification",
   ]
 ```
 
